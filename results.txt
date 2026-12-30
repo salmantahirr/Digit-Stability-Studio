@@ -1,0 +1,35 @@
+Source shape, missing cells and duplicate keys (1797, 3) (0, 0)
+float64    2
+int64      1
+Name: count, dtype: int64
+            ink  central ink
+count  1797.000     1797.000
+mean    312.587      132.994
+std      34.462       31.586
+min     185.000       46.000
+25%     285.000      108.000
+50%     313.000      132.000
+75%     338.000      156.000
+max     433.000      240.000
+Correlation 0.4893
+Above median 881
+SELECT segment,count(*) AS n,avg("central ink") AS mean_value FROM records GROUP BY segment ORDER BY segment
+ segment   n  mean_value
+       0 178     106.770
+       1 182     159.637
+       2 177     102.215
+       3 183     107.372
+       4 181     171.365
+       5 182     115.099
+       6 181     141.912
+       7 179     141.140
+       8 174     155.851
+       9 180     128.656
+k, condition, correct, total 1 original 444 450
+accuracy 0.9867
+k, condition, correct, total 1 shifted 270 450
+accuracy 0.6
+k, condition, correct, total 5 original 440 450
+accuracy 0.9778
+k, condition, correct, total 5 shifted 274 450
+accuracy 0.6089
